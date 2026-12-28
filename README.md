@@ -1,6 +1,8 @@
 # CSV Database Pipeline
 
-A small, auditable Python ingestion tool that turns daily CSV exports into validated database records. Built as an independent portfolio project using fictional order data; not a completed client engagement.
+[![Tests](https://github.com/Yen-zo/csv-db-pipeline/actions/workflows/test.yml/badge.svg)](https://github.com/Yen-zo/csv-db-pipeline/actions/workflows/test.yml)
+
+A small, auditable Python ingestion tool that turns daily CSV exports into validated database records. Built as an independent portfolio project using fictional order data; not a completed client engagement. The implementation was developed with AI assistance and validated using automated tests.
 
 ## What it demonstrates
 
@@ -118,7 +120,7 @@ $env:TEST_DATABASE_URL = 'postgresql://pipeline:local-demo-only@localhost:55432/
 python -m unittest discover -s tests -v
 ```
 
-GitHub Actions runs the same tests with PostgreSQL 16. Without `TEST_DATABASE_URL`, the integration cases are explicitly skipped. At project creation, six local tests passed; four PostgreSQL cases were not run because the development environment lacked a PostgreSQL server and driver. The workflow is provided but has not yet run remotely.
+GitHub Actions runs the same tests with PostgreSQL 16. Without `TEST_DATABASE_URL`, the integration cases are explicitly skipped. Verified in [GitHub Actions run #1](https://github.com/Yen-zo/csv-db-pipeline/actions/runs/52243484673): all 10 tests passed, including all four PostgreSQL 16 integration tests, with no skips.
 
 ## Design decisions and limits
 
