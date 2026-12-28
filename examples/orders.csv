@@ -1,0 +1,7 @@
+order_id,order_date,customer,quantity,unit_price
+EX-001,2026-12-20,Blue Oak Demo,2,19.95
+EX-002,2026-12-21,Northstar Demo,1,45.00
+EX-003,2026-12-21,"Cedar, Inc. Demo",4,5.5
+EX-001,2026-12-20,Blue Oak Demo,2,19.95
+EX-004,2026-12-22,Maple Demo,0,15.00
+EX-002,2026-12-21,Northstar Demo,2,45.00
